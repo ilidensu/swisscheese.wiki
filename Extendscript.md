@@ -6,7 +6,7 @@ To make sure your window is persistent when creating it as a panel or palette yo
 or
 
     #targetengine 'persistentRequired';
-    var win = new Window("panel");
+    var win = new Window("window");
 
 or
 
