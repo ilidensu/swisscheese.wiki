@@ -17,3 +17,5 @@ The second way* is to use the app.doScript function:
 *I have not yet tried this yet but from the online wisdom is that the function **only** works in **Indesign**.
 
 
+Additional links:
+[https://stackoverflow.com/a/15097975](https://stackoverflow.com/a/15097975)
