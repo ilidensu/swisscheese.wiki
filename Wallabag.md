@@ -61,12 +61,30 @@ Change the permissions of the following folders to allow for web access
      $ sudo chown -R www-data:www-data /var/www/html/wallabag/vendor
      $ sudo chown -R www-data:www-data /var/www/html/wallabag/data
 
+### Configuration on Nginx
 
+     $ cd /etc/nginx/sites-available
+     $ sudo nano /etc/nginx/sites-available/wallabag
 
-
-
-
-
+     server{
+            listen 8000;
+            server_name korhal.space;
+            root /var/www/html/wallabag/web;
+            
+            location / {
+                        fastcgi_pass unix:/run/php/php7.0-fpm.sock;
+                        fastcgi_split_path_info ^(.+\.php) (/.*)$;
+                        include fastcgi_params;
+                        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+                        fastcgi_param DOCUMENT_ROOT $realpath_root;
+                        internal;
+            }
+            location ~ \.php$ {
+                        return 404;
+            }
+            error_log /var/log/nginx/wallabag_error.log;
+            access_log /var/log/nginx/wallabag_access.log;
+     }
 
 
 
