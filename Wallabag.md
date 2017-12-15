@@ -68,7 +68,7 @@ Change the permissions of the following folders to allow for web access
 
      server{
             listen 8000;
-            server_name korhal.space;
+            server_name DomainName;
             root /var/www/html/wallabag/web;
             
             location / {
