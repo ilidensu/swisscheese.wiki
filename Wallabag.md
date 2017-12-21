@@ -100,7 +100,8 @@ Troubleshoot
  Check the _permissions_ of **Owner:Group** is set to **www-data:www-data** of the main files (web, var, bin, app/config, vendor, data)
  - Permissions are correct but still a blank page. 
 Check if installation occurred in the /var/www/html/wallabag folder instead of local account folder. Issues is that some configuration settings occur during this time that point back to the full installation directory. Issues such as security is set and cannot be undone and requires you to activate the 'make install' again in the web folder
-
+ - Placed nginx configuration port inside DO file instead of making one for wallabag
+ - Used commands such as `netstat -plnt` to check for active connections and `ufw status verbose` to check if port is open
 
 
 
