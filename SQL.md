@@ -1,16 +1,16 @@
 Command
 listagg to aggregate all the results based on grouping of the rows for that particular column
 
-select
-   deptno,
-   listagg (ename, ',') 
-WITHIN GROUP 
-(ORDER BY ename) enames
-FROM 
-   emp
-GROUP BY 
-   deptno
-/ 
+    select
+       deptno,
+       listagg (ename, ',') 
+    WITHIN GROUP 
+    (ORDER BY ename) enames
+    FROM 
+       emp
+    GROUP BY 
+       deptno
+    / 
 
     DEPTNO ENAMES                                            
 ---------- --------------------------------------------------
