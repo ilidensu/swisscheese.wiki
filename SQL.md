@@ -12,8 +12,8 @@ listagg to aggregate all the results based on grouping of the rows for that part
        deptno
     / 
 
-    DEPTNO ENAMES                                            
----------- --------------------------------------------------
+        DEPTNO ENAMES                                            
+     ---------- --------------------------------------------------
         10 CLARK,KING,MILLER                                 
         20 ADAMS,FORD,JONES,SCOTT,SMITH                
         30 ALLEN,BLAKE,JAMES,MARTIN,TURNER,WARD 
