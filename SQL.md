@@ -24,3 +24,9 @@ listagg to aggregate all the results based on grouping of the rows for that part
 
 
 http://www.dba-oracle.com/t_sql_within_group.htm
+
+
+If you are using PEOPLECODE to call sql via the SQLExec() function, do not use ';' inside the string of the sql_query
+
+    SQLExec('DROP TRIGGER Trigger_name'); // No Error
+    SQLExec('DROP TRIGGER Trigger_Name;'); // Error
