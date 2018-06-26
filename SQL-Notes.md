@@ -1,0 +1,1 @@
+SQL requires you to think of the data as a set and not individual rows
