@@ -16,3 +16,10 @@
 ## Spoofing
 
 * dnschef
+
+
+
+
+
+DNS Leak
+https://portswigger.net/web-security/cross-site-scripting/reflected
