@@ -22,4 +22,6 @@
 
 
 DNS Leak
+https://en.wikipedia.org/wiki/DNS_leak
+Reflected Cross Site Scripting (XSS)
 https://portswigger.net/web-security/cross-site-scripting/reflected
